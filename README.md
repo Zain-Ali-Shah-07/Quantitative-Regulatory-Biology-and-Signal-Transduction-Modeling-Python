@@ -30,7 +30,7 @@ Run each notebook from the top; the first cell loads its packages.
 
 ## Notes
 
-- The notebooks and reports build on templates and questions supplied by the course. Check the course's sharing rules before making this repository public.
+- The notebooks and reports build on templates and questions supplied by the course.
 - The scaffold signaling report was group work. Email addresses in it are redacted.
 - In the caspase parameter sensitivity notebook, rerun the default parameter cell before each part, because each part overwrites those values. The sampling is random and unseeded, so results vary slightly between runs.
 - The caspase activation report discusses solver warnings at extreme binding parameters, so read those results as exploratory.
