@@ -1,4 +1,4 @@
-# Biological Modeling (M178)
+# Quantitative Regulatory Biology and Signal Transduction Modeling (Python)
 
 Python simulations of cell signaling and gene regulation from UCLA PhySci/MiMG/CaSB M178, Fall 2026. The models are ordinary differential equations solved with SciPy.
 
