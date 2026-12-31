@@ -4,7 +4,7 @@ Python simulations of cell signaling and gene regulation from UCLA PhySci/MiMG/C
 
 ## Models
 
-Folders follow the course order. Each holds `simulation.ipynb` (the code and figures) and `report.pdf` (the write-up), except where noted.
+Folders follow the course order. Each holds `simulation.ipynb` (the code and figures) and `report.pdf` (the write-up).
 
 | # | Folder | What it models |
 | --- | --- | --- |
@@ -15,7 +15,7 @@ Folders follow the course order. Each holds `simulation.ipynb` (the code and fig
 | 5 | [NF-κB signaling dynamics](05-nfkb-signaling-dynamics/) | NF-κB responses to IKK duration and amplitude |
 | 6 | [Gene expression and transcriptional logic](06-gene-expression-and-transcriptional-logic/) | Simple expression, OR and AND gates, sequential activation |
 | 7 | [Immune signaling and feedback](07-immune-signaling-and-feedback/) | NF-κB/p50 and interferon models with signaling history |
-| 8 | [Caspase parameter sensitivity](08-caspase-parameter-sensitivity/) | Cell fate when caspase model parameters vary across a population (report only) |
+| 8 | [Caspase parameter sensitivity](08-caspase-parameter-sensitivity/) | Cell fate when caspase model parameters vary across a population |
 
 ## Running the notebooks
 
@@ -32,4 +32,5 @@ Run each notebook from the top; the first cell loads its packages.
 
 - The notebooks and reports build on templates and questions supplied by the course. Check the course's sharing rules before making this repository public.
 - The scaffold signaling report was group work. Email addresses in it are redacted.
+- In the caspase parameter sensitivity notebook, rerun the default parameter cell before each part, because each part overwrites those values. The sampling is random and unseeded, so results vary slightly between runs.
 - The caspase activation report discusses solver warnings at extreme binding parameters, so read those results as exploratory.
